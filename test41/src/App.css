@@ -1,0 +1,50 @@
+:root {
+  --primary: #1976d2;
+  --primary-dark: #125a9c;
+  --bg1: #f5f5f5;
+  --bg2: #fafafa;
+  --muted: #666;
+}
+
+* { box-sizing: border-box; }
+
+.app {
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 20px;
+  font-family: Inter, Arial, sans-serif;
+  color: #111;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn:hover { 
+  background: var(--primary-dark); 
+}
+
+.user-id {
+  color: var(--muted);
+  font-weight: 600;
+}
+
